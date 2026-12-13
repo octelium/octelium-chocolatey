@@ -3,19 +3,19 @@ $ErrorActionPreference = 'Stop'
 $arch = if ($env:PROCESSOR_ARCHITECTURE -eq 'ARM64') { 'arm64' } else { 'amd64' }
 
 if ($arch -eq 'arm64') {
-    $urlOctelium    = "https://github.com/octelium/octelium/releases/download/v0.54.0/octelium-0.54.0-arm64.msi"
-    $hashOctelium   = "c317a7dd9cb70f804a6258a9d512af80b6f05cd4592cd7ff67817e5703a2d697"
-    $urlOcteliumctl = "https://github.com/octelium/octelium/releases/download/v0.54.0/octeliumctl-0.54.0-arm64.msi"
-    $hashOcteliumctl= "fcb740635f5fbe78843f24a426559fb65d1bad168753d38a6d7445a27601b2b5"
-    $urlOctops      = "https://github.com/octelium/octelium/releases/download/v0.54.0/octops-0.54.0-arm64.msi"
-    $hashOctops     = "23d2df15c96d6e65910dbe540e33d3b7da254a0724a707573085e64bc3a3d356"
+    $urlOctelium    = "https://github.com/octelium/octelium/releases/download/v0.55.0/octelium-0.55.0-arm64.msi"
+    $hashOctelium   = "4233eb56e3732f825bc27a8fc9d558dcb5948f25dc4a1dd3287d391d31af16c7"
+    $urlOcteliumctl = "https://github.com/octelium/octelium/releases/download/v0.55.0/octeliumctl-0.55.0-arm64.msi"
+    $hashOcteliumctl= "02e0e2d856f4fa46ae40cf59bdf32116026e5e1c701c004a81073ceabbecadf6"
+    $urlOctops      = "https://github.com/octelium/octelium/releases/download/v0.55.0/octops-0.55.0-arm64.msi"
+    $hashOctops     = "70ca97dccdd745f1283a09aa05e4d7062f3ce4de7ccf693fffd95ab46035851c"
 } else {
-    $urlOctelium    = "https://github.com/octelium/octelium/releases/download/v0.54.0/octelium-0.54.0-amd64.msi"
-    $hashOctelium   = "439e6c7e4514b8992b29900116af611095f5b10126c52c10689ce3c73066f4f4"
-    $urlOcteliumctl = "https://github.com/octelium/octelium/releases/download/v0.54.0/octeliumctl-0.54.0-amd64.msi"
-    $hashOcteliumctl= "6f5b020beb7360a993fa496fd08d2691d7a4d36dd88e08ed1d6e5fb9c38cc1ec"
-    $urlOctops      = "https://github.com/octelium/octelium/releases/download/v0.54.0/octops-0.54.0-amd64.msi"
-    $hashOctops     = "a1b41e9bbf312dea96163f32fc015810a79e6cc1fcdd1d06f034f9548832763d"
+    $urlOctelium    = "https://github.com/octelium/octelium/releases/download/v0.55.0/octelium-0.55.0-amd64.msi"
+    $hashOctelium   = "d0b4cc9230499ee4a045998ae8be3e2cd9bbacfb9396c5be7ea44fd01193001b"
+    $urlOcteliumctl = "https://github.com/octelium/octelium/releases/download/v0.55.0/octeliumctl-0.55.0-amd64.msi"
+    $hashOcteliumctl= "20ec040e5c5f3c4e9f907863bc8c46b7c687a2a556a292402edcb9dba6627264"
+    $urlOctops      = "https://github.com/octelium/octelium/releases/download/v0.55.0/octops-0.55.0-amd64.msi"
+    $hashOctops     = "6ae597c5ca6383187c480d443e168fd1f5f763f6c17bf8abb54067855395bcf9"
 }
 
 $packageArgs = @{
